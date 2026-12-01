@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>www-test (aiqua scope)</title></head>
+<body>
+  <h1>WWW domain (cross-domain test - reusing existing push scope)</h1>
+  <button onclick="qg('track', 'checkout_completed', {valueToSum: 100})">模擬完成結帳</button>
+  <a href="https://tour-test.vercel.app/">前往 tour-test (直接跨站)</a>
+
+  <script type="text/javascript">
+    !function(q,g,r,a,p,h,js) {
+      q.appier=q.qg;
+      if(q.qg)return;
+      js=q.appier=q.qg=function() {
+        js.callmethod ? js.callmethod.call(js, arguments) : js.queue.push(arguments);
+      };
+      js.queue=[];
+      p=g.createElement(r);p.async=!0;p.src=a;h=g.getElementsByTagName(r)[0];
+      h.parentNode.insertBefore(p,h);
+    } (window,document,'script','https://cdn-prd-gcp-jp0.aiqua.io/qgraph.6b4ce1e5264939e30dc6.js');
+  </script>
+</body>
+</html>
